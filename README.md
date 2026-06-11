@@ -94,4 +94,4 @@ kartierung-sierra-elvira/
 
 ---
 
-*Projekt erstellt im Rahmen des Edafologie-Studiums | Universität Granada*
+*Projekt erstellt im Rahmen des Erasmusaufenthalts | Universität Granada*
